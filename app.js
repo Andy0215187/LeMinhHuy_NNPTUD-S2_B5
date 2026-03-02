@@ -22,6 +22,8 @@ app.use(express.static(path.join(__dirname, 'public')));
 app.use('/', require('./routes/index'));
 //localhost:3000/users
 app.use('/users', require('./routes/users'));
+//localhost:3000/roles
+app.use('/roles', require('./routes/roles'));
 app.use('/products', require('./routes/products'));
 
 // catch 404 and forward to error handler
